@@ -1,0 +1,105 @@
+{
+ "settings": {
+  "whatsapp": "",
+  "currency": "EUR",
+  "hideDemoNote": false
+ },
+ "products": [
+  {
+   "id": 1,
+   "name": "Crème hydratante",
+   "ar": "كريم مرطب",
+   "category": "soin",
+   "cat": "Soin & beauté",
+   "catAr": "العناية والجمال",
+   "desc": "Hydratation quotidienne du visage.",
+   "descAr": "ترطيب يومي للوجه.",
+   "price": 12.9,
+   "icon": "🧴"
+  },
+  {
+   "id": 2,
+   "name": "Sérum visage",
+   "ar": "سيروم للوجه",
+   "category": "soin",
+   "cat": "Soin & beauté",
+   "catAr": "العناية والجمال",
+   "desc": "Un geste douceur pour votre routine.",
+   "descAr": "خطوة لطيفة في روتين العناية.",
+   "price": 18.5,
+   "icon": "💧"
+  },
+  {
+   "id": 3,
+   "name": "Shampooing doux",
+   "ar": "شامبو لطيف",
+   "category": "hygiene",
+   "cat": "Hygiène",
+   "catAr": "النظافة",
+   "desc": "Pour le soin quotidien des cheveux.",
+   "descAr": "للعناية اليومية بالشعر.",
+   "price": 9.9,
+   "icon": "🧴"
+  },
+  {
+   "id": 4,
+   "name": "Gel nettoyant",
+   "ar": "جل منظف",
+   "category": "hygiene",
+   "cat": "Hygiène",
+   "catAr": "النظافة",
+   "desc": "Nettoie en douceur la peau.",
+   "descAr": "ينظف البشرة بلطف.",
+   "price": 8.5,
+   "icon": "🫧"
+  },
+  {
+   "id": 5,
+   "name": "Crème mains",
+   "ar": "كريم اليدين",
+   "category": "soin",
+   "cat": "Soin & beauté",
+   "catAr": "العناية والجمال",
+   "desc": "Confort et douceur pour les mains.",
+   "descAr": "راحة ونعومة لليدين.",
+   "price": 6.9,
+   "icon": "🤲"
+  },
+  {
+   "id": 6,
+   "name": "Accessoire bien-être",
+   "ar": "إكسسوار للعناية",
+   "category": "bienetre",
+   "cat": "Bien-être",
+   "catAr": "الرفاهية",
+   "desc": "Un essentiel pour votre quotidien.",
+   "descAr": "منتج أساسي ليومك.",
+   "price": 7.5,
+   "icon": "🌿"
+  },
+  {
+   "id": 7,
+   "name": "Baume lèvres",
+   "ar": "مرطب الشفاه",
+   "category": "soin",
+   "cat": "Soin & beauté",
+   "catAr": "العناية والجمال",
+   "desc": "Pour des lèvres souples et protégées.",
+   "descAr": "لشفاه ناعمة ومحمية.",
+   "price": 4.9,
+   "icon": "💚"
+  },
+  {
+   "id": 8,
+   "name": "Soin corps",
+   "ar": "منتج للعناية بالجسم",
+   "category": "bienetre",
+   "cat": "Bien-être",
+   "catAr": "الرفاهية",
+   "desc": "Un moment de soin au quotidien.",
+   "descAr": "لحظة عناية كل يوم.",
+   "price": 14,
+   "icon": "🌸"
+  }
+ ]
+}
